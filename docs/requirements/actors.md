@@ -11,12 +11,13 @@
 
 ## Equipo y roles en el repositorio GitHub
 
-| # | Integrante | Usuario GitHub | Rol Scrum | Permiso en GitHub | Responsabilidad en el repositorio |
-|---|---|---|---|---|---|
-| 1 | Hugo Antonio Ordoño Quispe | `@usuario-1` | Scrum Master / Líder técnico | **Admin** | Configura ramas protegidas, workflows y colaboradores |
-| 2 | Integrante 2 | `@usuario-2` | Product Owner | **Maintain** | Prioriza el backlog, acepta o rechaza historias, aprueba PR de documentación |
-| 3 | Integrante 3 | `@usuario-3` | Developer (Backend) | **Write** | Implementa código en `src/`, crea ramas y Pull Requests |
-| 4 | Integrante 4 | `@usuario-4` | QA / Developer | **Write** | Mantiene `tests/`, escenarios Gherkin y reporta bugs |
+| # | Integrante | Rol Scrum | Permiso en GitHub | Responsabilidad en el repositorio |
+|---|---|---|---|---|
+| 1 | Jhosep Rodrigo Arocutipa Mamani |Scrum Master / Líder técnico | **Admin** | Configura ramas protegidas, workflows y colaboradores |
+| 2 | Hugo Antonio Ordoño Quispe |  Product Owner | **Maintain** | Prioriza el backlog, acepta o rechaza historias, aprueba PR de documentación |
+| 3 | Ronald Alexander Huaman Huanca | Developer (Backend) | **Write** | Implementa código en `src/`, crea ramas y Pull Requests |
+| 4 | Marco Antonio Mamani Murillo| QA / Developer | **Write** | Mantiene `tests/`, escenarios Gherkin y reporta bugs |
+| 5 | Silvana Beatriz Cabana Yupanqui | Project Reviewer | View / Read |Revisa el proyecto |
 
 > Reemplaza `@usuario-N` y los nombres por los de tu equipo. Pasos: *Settings → Collaborators and teams → Add people* y elegir el rol indicado.
 
