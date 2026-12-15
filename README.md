@@ -12,6 +12,9 @@ RU → RF/RNF → Historias de usuario → INVEST → BDD/Gherkin → Product Ba
 | RU-002 Gestión de habitaciones | [HU-002](docs/user-stories/HU-002.md) | 01 |
 | RU-003 Gestión de estadías y pagos | [HU-003](docs/user-stories/HU-003.md) | 02 |
 
+---
+**Equipo de Desarrollo & Roles**
+
 | Integrante | Rol en el Proyecto |
 | :--- | :--- | :--- |
 | **Jhosep Rodrigo Arocutipa Mamani** | Líder Técnico / Backend Dev | 
