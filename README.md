@@ -12,13 +12,13 @@ RU → RF/RNF → Historias de usuario → INVEST → BDD/Gherkin → Product Ba
 | RU-002 Gestión de habitaciones | [HU-002](docs/user-stories/HU-002.md) | 01 |
 | RU-003 Gestión de estadías y pagos | [HU-003](docs/user-stories/HU-003.md) | 02 |
 
-## Equipo y roles en GitHub
-| Integrante | Rol Scrum | Permiso GitHub |
-|---|---|---|
-| Hugo Antonio Ordoño Quispe | Scrum Master / Líder técnico | Admin |
-| Integrante 2 | Product Owner | Maintain |
-| Integrante 3 | Developer (Backend) | Write |
-| Integrante 4 | QA / Developer | Write |
+| Integrante | Rol en el Proyecto |
+| :--- | :--- | :--- |
+| **Jhosep Rodrigo Arocutipa Mamani** | Líder Técnico / Backend Dev | 
+| **Hugo Antonio Ordoño Quispe** | Scrum Master / Analista Funcional | 
+| **Ronald Alexander Huaman Huanca** | Product Owner / Frontend Dev | 
+| **Marco Antonio Mamani Murillo** | QA / DBA / Developer |
+
 
 Detalle en [`docs/requirements/actors.md`](docs/requirements/actors.md).
 
