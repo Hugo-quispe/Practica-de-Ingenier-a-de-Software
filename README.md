@@ -16,7 +16,7 @@ RU → RF/RNF → Historias de usuario → INVEST → BDD/Gherkin → Product Ba
 **Equipo de Desarrollo & Roles**
 
 | Integrante | Rol en el Proyecto |
-| :--- | :--- | :--- |
+| :--- | :--- |
 | **Jhosep Rodrigo Arocutipa Mamani** | Líder Técnico / Backend Dev | 
 | **Hugo Antonio Ordoño Quispe** | Scrum Master / Analista Funcional | 
 | **Ronald Alexander Huaman Huanca** | Product Owner / Frontend Dev | 
