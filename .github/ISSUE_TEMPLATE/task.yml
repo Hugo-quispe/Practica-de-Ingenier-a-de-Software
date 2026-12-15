@@ -1,0 +1,27 @@
+name: Tarea tecnica
+description: Tarea del Sprint Backlog derivada de una historia de usuario
+title: "[TASK] "
+labels: ["task"]
+body:
+  - type: input
+    id: hu
+    attributes:
+      label: Historia de usuario relacionada
+      placeholder: HU-001
+    validations:
+      required: true
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: Descripcion de la tarea
+    validations:
+      required: true
+  - type: input
+    id: sprint
+    attributes:
+      label: Sprint
+      placeholder: Sprint 01
+  - type: input
+    id: horas
+    attributes:
+      label: Estimacion (horas)

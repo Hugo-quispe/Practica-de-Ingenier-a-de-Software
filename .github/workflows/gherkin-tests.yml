@@ -1,0 +1,30 @@
+name: Gherkin (BDD)
+
+on:
+  push:
+    paths:
+      - "tests/**"
+      - "src/**"
+  pull_request:
+    paths:
+      - "tests/**"
+      - "src/**"
+
+jobs:
+  bdd:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: maven
+      - name: Ejecutar escenarios Gherkin
+        run: mvn -B test -Dtest=RunCucumberTest
+      - name: Publicar reporte Cucumber
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cucumber-report
+          path: target/cucumber-report.html
